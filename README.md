@@ -1,3 +1,3 @@
 <p align="center">
-  <img src="https://raw.githubusercontent.com/lewis-shearer/lewis-shearer/cad1fb1c3d0f19c46c3dd24693287b2f16a12dad/assets/readme.svg" alt="Lewis Shearer: tech stack, GitHub contributions, top languages, and community events" />
+  <img src="https://raw.githubusercontent.com/lewis-shearer/lewis-shearer/32ac0e428d440fe92d7832d00aa758d9a7488127/assets/readme.svg" alt="Lewis Shearer: tech stack, GitHub contributions, top languages, and community events" />
 </p>
